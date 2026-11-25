@@ -18,6 +18,6 @@ Die Funktion `greet` nimmt einen Namen entgegen und gibt eine Begrüssung zurüc
 
 ## Bild aus dem Gist
 
-![Bild aus dem Gist](https://gist.github.com/andrigujer10-hue/2ba6786c1e378e69c488ae2611f5e382/raw/d46a0fec914288ee0280f4c42ed362aaf557c486/bild.png)
+![Bild aus dem Gist](https://gist.githubusercontent.com/andrigujer10-hue/2ba6786c1e378e69c488ae2611f5e382/raw/d46a0fec914288ee0280f4c42ed362aaf557c486/bild.png)
 
 *Bildbeschreibung: Dieses Bild stammt aus meinem Gist [bild.png](https://gist.github.com/andrigujer10-hue/2ba6786c1e378e69c488ae2611f5e382) aus der Gist-Übung.*
